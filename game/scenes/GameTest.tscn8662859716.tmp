@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cc8ngxplmy24t"]
+
+[ext_resource type="Script" uid="uid://chnlfavsj7jej" path="res://game/scripts/GameTest.gd" id="1_nhj3g"]
+
+[node name="GameTest" type="Control" unique_id=1386124099]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=924582012]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=819654020]
+layout_mode = 2
+
+[node name="ButtonStartGame" type="Button" parent="VBoxContainer" unique_id=1727063182]
+layout_mode = 2
+
+[node name="ButtonAdvanceState" type="Button" parent="VBoxContainer" unique_id=1820484386]
+layout_mode = 2
+
+[node name="ButtonTestEffects" type="Button" parent="VBoxContainer" unique_id=1905077160]
+layout_mode = 2
+script = ExtResource("1_nhj3g")
+
+[connection signal="pressed" from="VBoxContainer/ButtonStartGame" to="VBoxContainer/ButtonTestEffects" method="_on_button_start_game_pressed"]
+[connection signal="pressed" from="VBoxContainer/ButtonAdvanceState" to="VBoxContainer/ButtonTestEffects" method="_on_button_advance_state_pressed"]
+[connection signal="pressed" from="VBoxContainer/ButtonTestEffects" to="VBoxContainer/ButtonTestEffects" method="_on_pressed"]

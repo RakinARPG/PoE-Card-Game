@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://ve8368rbwl2m"]
+
+[ext_resource type="Script" uid="uid://d0q7xurfllum0" path="res://game/locations/LocationData.gd" id="1_je0yp"]
+
+[resource]
+script = ExtResource("1_je0yp")
+location_name = "Vaal Pyramid"
+effect_type = 5
+description = "CORRUPT FIRST CARD"
+metadata/_custom_type_script = "uid://d0q7xurfllum0"

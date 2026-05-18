@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DeckConfig" format=3 uid="uid://5rwjvnubn1o5"]
+
+[ext_resource type="Script" uid="uid://22thnwcwwd5m" path="res://game/cards/CardData.gd" id="1_1t6q7"]
+[ext_resource type="Script" uid="uid://cs52s61p8067f" path="res://game/cards/DeckConfig.gd" id="2_dqc1l"]
+[ext_resource type="Resource" uid="uid://cwobpyhw4u2f1" path="res://game/cards/PutridGuardian.tres" id="2_vnqd7"]
+[ext_resource type="Resource" uid="uid://bp1arv4to7rf6" path="res://game/cards/ChayulaAcolyte.tres" id="3_rl1da"]
+[ext_resource type="Resource" uid="uid://darnj0a71xuaw" path="res://game/cards/WraeclastBleeder.tres" id="4_10uux"]
+[ext_resource type="Resource" uid="uid://bcxlek2w0qkdn" path="res://game/cards/VaalSentinel.tres" id="5_gs2m6"]
+
+[resource]
+script = ExtResource("2_dqc1l")
+cards = Array[ExtResource("1_1t6q7")]([ExtResource("2_vnqd7"), ExtResource("2_vnqd7"), ExtResource("3_rl1da"), ExtResource("4_10uux"), ExtResource("4_10uux"), ExtResource("4_10uux"), ExtResource("4_10uux"), ExtResource("4_10uux"), ExtResource("5_gs2m6"), ExtResource("5_gs2m6"), ExtResource("5_gs2m6"), ExtResource("5_gs2m6")])
+metadata/_custom_type_script = "uid://cs52s61p8067f"

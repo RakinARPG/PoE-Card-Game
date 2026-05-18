@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://bxp0lg4jt80gi"]
+
+[ext_resource type="Script" uid="uid://22thnwcwwd5m" path="res://game/cards/CardData.gd" id="1_msmom"]
+
+[resource]
+script = ExtResource("1_msmom")
+card_name = "Novice Exile"
+metadata/_custom_type_script = "uid://22thnwcwwd5m"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://darnj0a71xuaw"]
+
+[ext_resource type="Script" uid="uid://22thnwcwwd5m" path="res://game/cards/CardData.gd" id="1_47sbi"]
+
+[resource]
+script = ExtResource("1_47sbi")
+card_name = "Wraeclast Bleeder"
+cost = 3
+power = 2
+keywords = Array[int]([1])
+effect_text = "Reveal: Apply Bleed to an enemy card at this location."
+metadata/_custom_type_script = "uid://22thnwcwwd5m"

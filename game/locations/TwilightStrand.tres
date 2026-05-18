@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://5sc0k1fvud4s"]
+
+[ext_resource type="Script" uid="uid://d0q7xurfllum0" path="res://game/locations/LocationData.gd" id="1_qilbq"]
+
+[resource]
+script = ExtResource("1_qilbq")
+location_name = "Twilight Strand"
+effect_type = 1
+params = {
+"amount": 3
+}
+description = "First Card Bonus"
+metadata/_custom_type_script = "uid://d0q7xurfllum0"

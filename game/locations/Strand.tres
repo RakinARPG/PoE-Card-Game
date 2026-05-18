@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://s5bjdg3qku2"]
+
+[ext_resource type="Script" uid="uid://d0q7xurfllum0" path="res://game/locations/LocationData.gd" id="1_7og0s"]
+
+[resource]
+script = ExtResource("1_7og0s")
+location_name = "Strand"
+metadata/_custom_type_script = "uid://d0q7xurfllum0"

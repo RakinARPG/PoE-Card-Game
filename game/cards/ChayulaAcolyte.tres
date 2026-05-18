@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://bp1arv4to7rf6"]
+
+[ext_resource type="Script" uid="uid://22thnwcwwd5m" path="res://game/cards/CardData.gd" id="1_5qgft"]
+
+[resource]
+script = ExtResource("1_5qgft")
+card_name = "Chayula Acolyte"
+metadata/_custom_type_script = "uid://22thnwcwwd5m"

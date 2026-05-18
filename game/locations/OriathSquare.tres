@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://dut7cccfp1560"]
+
+[ext_resource type="Script" uid="uid://d0q7xurfllum0" path="res://game/locations/LocationData.gd" id="1_fdp3q"]
+
+[resource]
+script = ExtResource("1_fdp3q")
+location_name = "Oriath Square"
+effect_type = 9
+description = "No Destroy"
+metadata/_custom_type_script = "uid://d0q7xurfllum0"
