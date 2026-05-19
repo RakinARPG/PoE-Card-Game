@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 TurnManager="*uid://73xtpanhrwc2"
 EffectResolver="*uid://b0207wp6mmj0e"
 LocationManager="*uid://b25ys130tuqvv"
+DeckManager="*uid://cix2o6og8icuj"
 
 [display]
 

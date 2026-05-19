@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://22thnwcwwd5m" path="res://game/cards/CardData.gd" id="1_cdoa8"]
 [ext_resource type="Script" uid="uid://cs52s61p8067f" path="res://game/cards/DeckConfig.gd" id="2_d6tmg"]
-[ext_resource type="Resource" uid="uid://cwobpyhw4u2f1" path="res://game/cards/PutridGuardian.tres" id="2_vilfd"]
+[ext_resource type="Resource" uid="uid://5c3nbgeeixwi" path="res://game/cards/Zombie.tres" id="2_vilfd"]
 [ext_resource type="Resource" uid="uid://bxp0lg4jt80gi" path="res://game/cards/NoviceExile.tres" id="3_pnjbe"]
-[ext_resource type="Resource" uid="uid://bcxlek2w0qkdn" path="res://game/cards/VaalSentinel.tres" id="4_7cfvn"]
+[ext_resource type="Resource" uid="uid://m3odm5x4wj" path="res://game/cards/VaalSentinel.tres" id="4_7cfvn"]
 
 [resource]
 script = ExtResource("2_d6tmg")
